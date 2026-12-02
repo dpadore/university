@@ -57,6 +57,7 @@ public class App {
                 service.enrollStudent(student, course);
                 responseText = "OK: студент '" + studentName + "' записан на '" + courseTitle + "'";
             } catch (IllegalArgumentException ex) {
+                
                 responseText = "ERROR/DUPLICATE: " + ex.getMessage();
             }
 

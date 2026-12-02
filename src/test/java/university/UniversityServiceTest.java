@@ -93,7 +93,7 @@ class UniversityServiceTest {
 
         Student student = new Student("S7", "Иван Иванов");
         Course course1 = new Course("C1", "Java Разработка");
-        Course course2 = new Course("C2", "Математическое программирование");
+        Course course2 = new Course("C3", "Математическое программирование");
 
         assertEquals(0.0, registry.get("university_enrollments_total").counter().count());
         assertEquals(0.0, registry.get("university_enrollments_success_total").counter().count());
