@@ -1,6 +1,9 @@
 target/
+*.class
+*.log
 .idea/
 *.iml
 .vscode/
-*.log
+config/local-secrets.properties
+config/*.secret
 .DS_Store
