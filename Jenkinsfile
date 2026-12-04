@@ -65,9 +65,10 @@ pipeline {
                             variable: 'RECORD_SECRET'
                         )]) {
                             bat """
+                                mvn -q dependency:copy-dependencies -DoutputDirectory=target\\lib
                                 set APP_CONFIG=${configFile}
                                 set UNIVERSITY_RECORD_SECRET=%RECORD_SECRET%
-                                java -Dapp.config=${configFile} -cp "target\\classes" university.config.ConfigValidatorCli
+                                java -Dapp.config=${configFile} -cp "target\\classes;target\\lib\\*" university.config.ConfigValidatorCli
                             """
                         }
                     }
@@ -85,3 +86,4 @@ pipeline {
         }
     }
 }
+
