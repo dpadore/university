@@ -28,7 +28,7 @@ public class App {
         CourseRepository repository = new InMemoryCourseRepository();
         UniversityService service = new UniversityService(repository, registry);
 
-        Student defaultStudent = new Student("S1", "Иван Иванов");
+        Student defaultStudent = new Student("S5", "Иван Петров");
         Course defaultCourse = new Course("C1", "Java Разработка");
 
         service.enrollStudent(defaultStudent, defaultCourse);
